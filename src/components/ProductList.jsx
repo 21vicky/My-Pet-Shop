@@ -9,12 +9,12 @@ const PRODUCTS = [
   { id: 4, name: 'Rabbit', price: 6000, image: 'images/rabbit.jpg', description: 'Cute and fluffy rabbit' },
   { id: 5, name: 'Hamster', price: 2000, image: 'images/hamster.jpg', description: 'Small and adorable hamster' },
   { id: 6, name: 'Turtle', price: 10000, image: 'images/turtle.jpg', description: 'Long-living turtle pet' },
-  { id: 7, name: 'Labrador', price: 32000, image: '/images/labrador.jpg', description: 'Loyal and friendly labrador' },
-  { id: 8, name: 'Siamese Cat', price: 22000, image: '/images/siamese-cat.jpg', description: 'Elegant and vocal Siamese cat' },
-  { id: 9, name: 'Cockatiel', price: 4500, image: '/images/cockatiel.jpg', description: 'Playful cockatiel with crest' },
-  { id: 10, name: 'Guinea Pig', price: 2500, image: '/images/guinea-pig.jpg', description: 'Gentle and social guinea pig' },
-  { id: 11, name: 'Ferret', price: 8000, image: '/images/ferret.jpg', description: 'Curious and mischievous ferret' },
-  { id: 12, name: 'Goldfish', price: 700, image: '/images/goldfish.jpg', description: 'Easy-care goldfish' },
+  { id: 7, name: 'Labrador', price: 32000, image: 'images/labrador.jpg', description: 'Loyal and friendly labrador' },
+  { id: 8, name: 'Siamese Cat', price: 22000, image: 'images/siamese-cat.jpg', description: 'Elegant and vocal Siamese cat' },
+  { id: 9, name: 'Cockatiel', price: 4500, image: 'images/cockatiel.jpg', description: 'Playful cockatiel with crest' },
+  { id: 10, name: 'Guinea Pig', price: 2500, image: 'images/guinea-pig.jpg', description: 'Gentle and social guinea pig' },
+  { id: 11, name: 'Ferret', price: 8000, image: 'images/ferret.jpg', description: 'Curious and mischievous ferret' },
+  { id: 12, name: 'Goldfish', price: 700, image: 'images/goldfish.jpg', description: 'Easy-care goldfish' },
 ]
 
 export default function ProductList({ addToCart }) {
